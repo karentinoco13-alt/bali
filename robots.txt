@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://karentinoco13-alt.github.io/bali/sitemap.xml
